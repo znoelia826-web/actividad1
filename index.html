@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Actividad 1</title>
+  <script>
+    function saludar() {
+      const nombre = document.getElementById("nombre").value;
+      document.getElementById("mensaje").innerHTML =
+        "Hola: " + nombre + " Bienvenido";
+      document.getElementById("extra").innerHTML =
+        "Aplicativo web";
+    }
+  </script>
+</head>
+<body>
+  <h2>Ingresa tu nombre:</h2>
+  <input type="text" id="nombre" placeholder="Tu nombre">
+  <button onclick="saludar()">Enviar</button>
+  <p id="mensaje"></p>
+  <p id="extra"></p>
+</body>
+</html>
